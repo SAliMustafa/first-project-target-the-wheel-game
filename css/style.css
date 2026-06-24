@@ -1,1 +1,6 @@
-
+#spinning-circle {
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    background-color: rgb(1, 1, 69) ;
+}
